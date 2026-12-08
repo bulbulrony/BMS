@@ -3,7 +3,7 @@
 **Author:** Md. Bulbul Hasan (Student ID: `093241510003`)  
 **Stack:** PHP 8.2+ (Laravel), HTML5, CSS3, Bootstrap 5, JavaScript, MySQL  
 **GitHub Repository:** https://github.com/bulbulrony/bulbul-itm428  
-**Live Hosted URL:** `<SET_NEW_LIVE_URL>`  
+**Live Hosted URL:** https://bulbul-itm428.lovestoblog.com/  
 **SQL Database Export:** [`banking_management_system-v2.sql`](./banking_management_system-v2.sql) (uncompressed, self-contained)
 
 ---
@@ -68,5 +68,7 @@ A sleek, minimalistic, role-based **Banking Management System (BMS)** built with
 ---
 
 ## Live Hosting Deployment
+
+# Live Link: `https://bulbul-itm428.lovestoblog.com/`
 
 See [`DEPLOYMENT.md`](./DEPLOYMENT.md) for the complete shared-hosting / InfinityFree upload, `.env` production settings (`APP_DEBUG=false`), `.htaccess` routing, and phpMyAdmin import checklist.
