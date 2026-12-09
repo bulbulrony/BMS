@@ -69,6 +69,6 @@ A sleek, minimalistic, role-based **Banking Management System (BMS)** built with
 
 ## Live Hosting Deployment
 
-# Live Link: `https://bulbul-itm428.lovestoblog.com/`
+# Live Link: `https://bulbul-BMS.lovestoblog.com/`
 
 See [`DEPLOYMENT.md`](./DEPLOYMENT.md) for the complete shared-hosting / InfinityFree upload, `.env` production settings (`APP_DEBUG=false`), `.htaccess` routing, and phpMyAdmin import checklist.
