@@ -2,7 +2,7 @@
 
 **Author:** Md. Bulbul Hasan (Student ID: `093241510003`)  
 **Stack:** PHP 8.2+ (Laravel), HTML5, CSS3, Bootstrap 5, JavaScript, MySQL  
-**GitHub Repository:** https://github.com/bulbulrony/bulbul-itm428  
+**GitHub Repository:**  https://github.com/bulbulrony/bulbul-itm428  
 **Live Hosted URL:** https://bulbul-itm428.lovestoblog.com/  
 **SQL Database Export:** [`banking_management_system-v2.sql`](./banking_management_system-v2.sql) (uncompressed, self-contained)
 
